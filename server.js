@@ -23,6 +23,9 @@ const server = http.createServer((req, res) => {
   }
 });
 
-server.listen(3000, () => {
-  console.log("Servidor listo en http://localhost:3000");
+// 👇 IMPORTANTE PARA RENDER
+const PORT = process.env.PORT || 3000;
+
+server.listen(PORT, () => {
+  console.log("Servidor listo en puerto", PORT);
 });
